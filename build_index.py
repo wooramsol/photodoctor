@@ -148,7 +148,7 @@ LD = '''<script type="application/ld+json">
   {"@context":"https://schema.org","@graph":[
     {"@type":"WebSite","name":"포토닥터","alternateName":"PhotoDoctor","url":"https://photodoctor.kr/","inLanguage":"ko"},
     {"@type":"ProfessionalService","name":"포토닥터","alternateName":"PhotoDoctor","url":"https://photodoctor.kr/","image":"https://photodoctor.kr/img/og-image.png",
-     "description":"포토샵 합성 전문가가 모든 사진/문서 고쳐드립니다. 11년 경력 미술품 복원 전문가의 픽셀 단위 정밀 수정. 익명 상담, 작업 후 파일 즉시 삭제.",
+     "description":"포토샵 합성 전문가가 모든 사진/서류/문서/PDF/캡처 수정해 드립니다. 11년 경력 미술품 복원 전문가의 픽셀 단위 정밀 수정. 익명 상담, 작업 후 파일 즉시 삭제.",
      "email":"112__@naver.com","areaServed":"KR","priceRange":"₩100,000~",
      "serviceType":["사진 합성","이미지 수정","문서 이미지 수정","PDF 수정","사진 보정","사진 복원","미술품 복원"]},
     {"@type":"FAQPage","mainEntity":[
@@ -161,8 +161,8 @@ LD = '''<script type="application/ld+json">
   ]}
   </script>'''
 
-index = head("포토샵 합성 전문가가 모든 사진/문서 고쳐드립니다 | 포토닥터",
-             "포토샵 합성 전문가가 모든 사진/문서 고쳐드립니다. 11년 경력 미술품 복원 전문가의 픽셀 단위 정밀 수정 — 서류·문서·PDF 수정·편집·합성, 사진 합성, 캡처 자료. 익명 상담, 계좌이체, 작업 후 파일 즉시 삭제. 최소 10만원부터.",
+index = head("포토샵 합성 전문가가 모든 사진/서류/문서/PDF/캡처 수정해 드립니다 | 포토닥터",
+             "포토샵 합성 전문가가 모든 사진/서류/문서/PDF/캡처 수정해 드립니다. 11년 경력 미술품 복원 전문가의 픽셀 단위 정밀 수정 — 서류·문서·PDF 수정·편집·합성, 사진 합성, 캡처 자료. 익명 상담, 계좌이체, 작업 후 파일 즉시 삭제. 최소 10만원부터.",
              "https://photodoctor.kr/", LD)
 index += HEADER + f'''
   <main>
@@ -171,7 +171,7 @@ index += HEADER + f'''
       <div class="wrap hero__in">
         <div>
           <div class="kicker">11년 경력 · 미술품 복원 전문가</div>
-          <h1>포토샵 합성 전문가가<br>모든 사진/문서<br>고쳐드립니다.</h1>
+          <h1>포토샵 합성 전문가가<br>모든 사진/서류/문서/PDF/캡처<br>수정해 드립니다.</h1>
           <p class="hero__sub">모든 사진, 서류, 문서, PDF, 캡처까지</p>
           <ul class="hero__proof">
             <li>{I["check"]}24시간 내 작업완료</li>
