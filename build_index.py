@@ -28,7 +28,7 @@ def head(title, desc, url, ld):
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>{title}</title>
   <meta name="description" content="{desc}">
-  <meta name="keywords" content="포토닥터,사진합성,사진수정,이미지합성,문서수정,서류수정,PDF수정,포토샵 전문가,합성 전문가,사진 보정,사진 복원">
+  <meta name="keywords" content="포토닥터,서류수정,서류합성,서류포토샵,서류편집,문서수정,문서합성,문서포토샵,문서편집,pdf수정,pdf합성,pdf포토샵,pdf편집,사진합성,사진수정,사진포토샵,사진편집,이미지합성,이미지수정,이미지포토샵,이미지편집,포토샵 전문가,합성 전문가,사진 보정,사진 복원">
   <link rel="canonical" href="{url}">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#ffffff">
@@ -162,7 +162,7 @@ LD = '''<script type="application/ld+json">
   </script>'''
 
 index = head("포토샵 합성 전문가가 모든 사진/문서 고쳐드립니다 | 포토닥터",
-             "포토샵 합성 전문가가 모든 사진/문서 고쳐드립니다. 11년 경력 미술품 복원 전문가의 픽셀 단위 정밀 수정 — 사진 합성, 문서·서류 이미지, PDF·캡처 자료. 익명 상담, 계좌이체, 작업 후 파일 즉시 삭제. 최소 10만원부터.",
+             "포토샵 합성 전문가가 모든 사진/문서 고쳐드립니다. 11년 경력 미술품 복원 전문가의 픽셀 단위 정밀 수정 — 서류·문서·PDF 수정·편집·합성, 사진 합성, 캡처 자료. 익명 상담, 계좌이체, 작업 후 파일 즉시 삭제. 최소 10만원부터.",
              "https://photodoctor.kr/", LD)
 index += HEADER + f'''
   <main>
@@ -312,6 +312,7 @@ index += HEADER + f'''
           <div class="faq__item"><button class="faq__q" aria-expanded="false">작업 기간은 얼마나 걸리나요?</button><div class="faq__a">단순 수정은 당일~1일, 정밀 합성이나 복원은 며칠이 걸릴 수 있습니다. 상담 때 예상 소요 시간을 먼저 알려드립니다.</div></div>
           <div class="faq__item"><button class="faq__q" aria-expanded="false">어떤 파일을 보내면 되나요?</button><div class="faq__a">꼭 <b>원본 파일</b>(촬영 원본, 스캔 원본, PDF 원본)을 보내주세요. 화질이 좋을수록 결과가 자연스럽습니다. 캡처본도 가능하지만 원본이 있다면 원본을 권장합니다.</div></div>
           <div class="faq__item"><button class="faq__q" aria-expanded="false">결과물 수정 요청이 가능한가요?</button><div class="faq__a">네. 최초 의뢰 범위 안의 수정은 반영해 다시 보내드립니다. 다만 상담 시 요청하지 않은 부분은 합성에 반영되지 않으며, 최초 의뢰 내용과 다르거나 작업 진행 중 수정을 요청하시면 추가 비용이 청구될 수 있습니다.</div></div>
+          <div class="faq__item faq__item--more"><button class="faq__q" aria-expanded="false">서류·문서·PDF 수정도 가능한가요?</button><div class="faq__a">네. 서류 수정, 문서 편집, PDF 수정·합성처럼 포토샵으로 다루는 이미지 작업은 모두 가능합니다. 스캔본·사진·캡처·PDF 어떤 형식이든 보내주시면 원본과 같은 형식으로 돌려드립니다. 다만 행사목적의 공문서 위·변조, 타인의 권리를 침해하는 합성은 진행하지 않습니다.</div></div>
           <div class="faq__item faq__item--more"><button class="faq__q" aria-expanded="false">취소·환불 규정은 어떻게 되나요?</button><div class="faq__a"><b>기본 규정</b> — 작업 착수 이후 청약 철회 시, 진행된 작업량 또는 작업 일수를 산정한 금액을 공제하고 환불합니다.<br>· 작업 착수 후 청약 철회: 총 결제 금액의 최대 20%까지 환불<br>· 작업 50% 완료 후 청약 철회: 최대 10%까지 환불<br>· 작업 100% 완료 후: 환불 불가<br><b>전문가 책임 사유</b> — 작업 기간 미준수, 작업 태만 등 전문가 책임으로 인한 철회는 환불이 가능합니다.<br><b>의뢰인 책임 사유</b> — 작업이 시작되면 단순 변심 등 의뢰인 사유로 인한 전액 환불은 불가능합니다.</div></div>
         </div>
         <div class="cases-more"><button class="btn btn--light btn--block" data-faq-more data-label-open="접기" data-label-closed="더보기">더보기</button></div>
@@ -332,7 +333,7 @@ index += HEADER + f'''
     <div class="wrap">
      <details class="about__box">
       <summary class="about__title"><h2>포토닥터는 어떤 곳인가요</h2><span class="about__chev" aria-hidden="true">{I["down"]}</span></summary>
-      <p>포토닥터는 포토샵 합성 전문가가 사진과 문서를 원본처럼 고쳐드리는 이미지 정밀 수정 서비스입니다. 미술품 복원 분야에서 11년간 쌓은 기준으로 사진 합성, 인물·배경 수정, 사물 제거, 서류·문서 이미지 수정, PDF와 화면 캡처 자료 보정, 옛 사진 복원까지 픽셀 단위로 작업합니다. 자동 보정 프로그램이나 AI 필터로는 남는 어색한 경계와 흔적을 사람이 직접 다듬기 때문에, 어디를 고쳤는지 알 수 없는 결과물을 드립니다.</p>
+      <p>포토닥터는 포토샵 합성 전문가가 사진과 문서를 원본처럼 고쳐드리는 이미지 정밀 수정 서비스입니다. 미술품 복원 분야에서 11년간 쌓은 기준으로 사진 합성, 인물·배경 수정, 사물 제거, 서류·문서 이미지 수정, PDF와 화면 캡처 자료 보정, 옛 사진 복원까지 픽셀 단위로 작업합니다. 서류 수정·서류 편집·서류 합성, 문서 수정·문서 편집·문서 합성, PDF 수정·PDF 편집·PDF 합성처럼 포토샵으로 처리해야 하는 모든 이미지 작업을 한곳에서 맡기실 수 있습니다. 자동 보정 프로그램이나 AI 필터로는 남는 어색한 경계와 흔적을 사람이 직접 다듬기 때문에, 어디를 고쳤는지 알 수 없는 결과물을 드립니다.</p>
       <p>상담은 채널톡으로 익명 진행되며 이름이나 연락처를 묻지 않습니다. 수정할 이미지와 원하는 내용을 보내주시면 평균 1시간 안에 견적과 작업 시간을 안내하고, 계좌이체 입금 확인 후 작업을 시작합니다. 결과물은 원본과 같은 형식으로 전달하며, 최초 의뢰 범위 안의 수정은 포함됩니다. 최종 전달이 끝나면 원본과 결과물, 상담 기록을 모두 삭제해 어떤 파일도 보관하지 않습니다.</p>
       <p>미술관, 전시, 영화, 복원 관련 기업 114곳과 협업했고 누적 2,430건 이상의 작업에서 98.7%의 만족도를 기록했습니다. 최소 작업비는 1장 기준 10만원부터이며, 수정 범위와 난이도에 따라 상담에서 정확한 금액을 먼저 확인하실 수 있습니다.</p>
      </details>
