@@ -171,7 +171,7 @@ index += HEADER + f'''
       <div class="wrap hero__in">
         <div>
           <div class="kicker">11년 경력 · 미술품 복원 전문가</div>
-          <h1>포토샵 합성 전문가가<br>모든 사진/서류/문서/PDF/캡처<br>수정해 드립니다.</h1>
+          <h1>포토샵 합성 전문가가 모든 사진/서류/문서/PDF/캡처 수정해 드립니다.</h1>
           <ul class="hero__proof">
             <li>{I["check"]}24시간 내 작업완료</li>
             <li>{I["check"]}작업파일 즉시 삭제</li>
