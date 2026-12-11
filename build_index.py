@@ -76,7 +76,7 @@ HEADER = f'''  <header class="hd">
 FOOTER = '''  <footer class="ft">
     <div class="wrap">
       <p><b style="color:#0b0c10">포토닥터 PhotoDoctor</b> · 이미지 정밀 수정 전문</p>
-      <div class="ft__links"><a href="./#faq">자주 묻는 질문 · 환불 규정</a></div>
+      <div class="ft__links"><a href="./#faq">자주 묻는 질문 · 환불 규정</a><a href="https://blog.naver.com/null401" target="_blank" rel="noopener">네이버 블로그</a></div>
       <p>대표자 이메일 112__@naver.com · © 2026 PHOTODOCTOR. All rights reserved.</p>
     </div>
   </footer>
@@ -146,8 +146,8 @@ thumbs = "\n          ".join([thumb(i) for i in [6, 12, 15, 18, 19, 20, 21, 23, 
 
 LD = '''<script type="application/ld+json">
   {"@context":"https://schema.org","@graph":[
-    {"@type":"WebSite","name":"포토닥터","alternateName":"PhotoDoctor","url":"https://photodoctor.kr/","inLanguage":"ko"},
-    {"@type":"ProfessionalService","name":"포토닥터","alternateName":"PhotoDoctor","url":"https://photodoctor.kr/","image":"https://photodoctor.kr/img/og-image.png",
+    {"@type":"WebSite","name":"포토닥터","alternateName":"PhotoDoctor","url":"https://photodoctor.kr/","sameAs":["https://blog.naver.com/null401"],"inLanguage":"ko"},
+    {"@type":"ProfessionalService","name":"포토닥터","alternateName":"PhotoDoctor","url":"https://photodoctor.kr/","sameAs":["https://blog.naver.com/null401"],"image":"https://photodoctor.kr/img/og-image.png",
      "description":"포토샵 합성 전문가가 모든 사진/서류/문서/PDF/캡처 수정해 드립니다. 11년 경력 미술품 복원 전문가의 픽셀 단위 정밀 수정. 익명 상담, 작업 후 파일 즉시 삭제.",
      "email":"112__@naver.com","areaServed":"KR","priceRange":"₩100,000~",
      "serviceType":["사진 합성","이미지 수정","문서 이미지 수정","PDF 수정","사진 보정","사진 복원","미술품 복원"]},
