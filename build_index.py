@@ -193,14 +193,6 @@ index += HEADER + f'''
         <div><div class="strip__num">98.7<small>%</small></div><div class="strip__lbl">고객 만족도</div></div>
         <div><div class="strip__num">114<small>곳</small></div><div class="strip__lbl">기업 파트너</div></div>
       </div>
-      <div class="wrap">
-        <div class="partners partners--strip" aria-label="기업 파트너 로고">
-          <div class="partners__track">
-            {''.join(f'<img src="img/partners/{i:02d}.webp" width="300" height="150" alt="파트너 로고" loading="lazy" decoding="async">' for i in range(1, 16))}
-            {''.join(f'<img src="img/partners/{i:02d}.webp" width="300" height="150" alt="" aria-hidden="true" loading="lazy" decoding="async">' for i in range(1, 16))}
-          </div>
-        </div>
-      </div>
     </section>
 
     <!-- CASES -->
