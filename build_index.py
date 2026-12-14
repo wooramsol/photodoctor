@@ -68,7 +68,6 @@ HEADER = f'''  <header class="hd">
       <nav class="hd__nav" aria-label="주요 메뉴">
         <a href="./#cases">포트폴리오</a><a href="./#why">전문성·보안</a><a href="./#process">진행 절차</a><a href="./#price">비용</a><a href="./#faq">FAQ</a>
       </nav>
-      <button class="btn btn--sm" data-channel-open>{I["chat"]}익명 상담 <span class="badge" data-channel-badge></span></button>
     </div>
   </header>
 '''
@@ -83,8 +82,7 @@ FOOTER = '''  <footer class="ft">
 '''
 
 def tail():
-    return f'''  <button class="btn fab" data-channel-open>{I["chat"]}채팅 상담 <span class="badge" data-channel-badge></span></button>
-
+    return f'''
   <div class="lightbox" role="dialog" aria-modal="true" aria-label="포트폴리오 크게 보기">
     <button class="lightbox__close" aria-label="닫기">×</button>
     <button class="lightbox__btn lightbox__prev" aria-label="이전">‹</button>
@@ -100,9 +98,8 @@ def tail():
     /* 성능: 첫 화면을 먼저 그린 뒤, 사용자가 화면을 건드리거나(스크롤·터치·클릭) 로드 3초 후에 채널톡을 불러옵니다 */
     var ev=["scroll","touchstart","pointerdown","keydown"];function once(){{ev.forEach(function(e){{w.removeEventListener(e,once);}});l();}}
     ev.forEach(function(e){{w.addEventListener(e,once,{{passive:true}});}});
-    w.addEventListener("load",function(){{setTimeout(l,3000);}});}})();
-    ChannelIO('boot', {{ "pluginKey": "{CHANNEL_KEY}", "hideChannelButtonOnBoot": true }});
-    ChannelIO('onBadgeChanged', function (n) {{ document.querySelectorAll('[data-channel-badge]').forEach(function (b) {{ b.textContent = n; b.classList.toggle('is-on', n > 0); }}); }});
+    w.addEventListener("load",function(){{setTimeout(l,1500);}});}})();
+    ChannelIO('boot', {{ "pluginKey": "{CHANNEL_KEY}" }});
   </script>
   <!-- 네이버 프리미엄 로그분석 — 광고 계정에서 발급받은 ID로 교체 후 주석 해제
   <script src="//wcs.naver.net/wcslog.js"></script>
